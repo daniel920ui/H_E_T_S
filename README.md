@@ -91,10 +91,10 @@ To provide a simple and accessible digital healthcare solution that improves hos
 
 ## 👩‍💻 Developer
 
-**Dhivyapriya V**
+**Daniel x**
 
-- GitHub: https://github.com/Dhivyapriya0906/
-- LinkedIn: https://www.linkedin.com/in/dhivyapriya0906/
+- GitHub: https://github.com/daniel920ui
+- LinkedIn: https://linkedin.com/in/daniel9235
 
 ---
 
